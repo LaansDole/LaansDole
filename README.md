@@ -93,4 +93,4 @@
 
 ### Daily Byte of Humor <img src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/happy.gif" width="29px">
 
-<h3><strong>What do you call a caveman's fart?</strong></h3><h4><i>A blast from the past.</i></h4>
+<h3><strong>Why was the river rich?</strong></h3><h4><i>Because it had two banks.</i></h4>
