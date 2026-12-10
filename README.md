@@ -93,4 +93,4 @@
 
 ### Daily Byte of Humor <img src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/happy.gif" width="29px">
 
-<h3><strong>Why did the programmer jump on the table?</strong></h3><h4><i>Because debug was on his screen.</i></h4>
+<h3><strong>My wife left me because I'm too insecure and paranoid.</strong></h3><h4><i>Oh wait, never mind. She was just getting the mail.</i></h4>
