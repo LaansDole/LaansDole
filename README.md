@@ -93,4 +93,4 @@
 
 ### Daily Byte of Humor <img src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/happy.gif" width="29px">
 
-<h3><strong>My wife left me because I'm too insecure and paranoid.</strong></h3><h4><i>Oh wait, never mind. She was just getting the mail.</i></h4>
+<h3><strong>My employer came running to me and said, "I was looking for you all day! Where the hell have you been?"</strong></h3><h4><i>I replied, "Good employees are hard to find."</i></h4>
