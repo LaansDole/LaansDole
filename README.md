@@ -94,4 +94,4 @@
 
 ### Daily Byte of Humor <img src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/happy.gif" width="29px">
 
-<h3><strong>Why does no one like SQLrillex?</strong></h3><h4><i>He keeps dropping the database.</i></h4>
+<h3><strong>Two peanuts were walking.</strong></h3><h4><i>One was assaulted.</i></h4>
