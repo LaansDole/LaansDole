@@ -20,4 +20,4 @@ comments: true
 </button> -->
 <h2><strong>Laugh of the Day</strong></h2>
 
-<blockquote><h3>I just got fired from my job at the keyboard factory.</h3><h4><i>They told me I wasn't putting in enough shifts.</i></h4></blockquote>
+<blockquote><h3>Why do they call it hyper terminal?</h3><h4><i>Too much Java.</i></h4></blockquote>
