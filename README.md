@@ -23,8 +23,8 @@
 <!-- HERMES_REPORTS_START -->
 ### Latest Research Reports <img src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/PC.gif" width="29px">
 
+- **2026-12-27** · [slack-mention-watch: how is it built, and where does its complexity sit?](https://laansdole.github.io/my-hermes-skills/reports/2026-12/2026-12-27-slack-mention-watch-system-design.html) — The design is sound at its edges and tangled in the middle: Slack access, remote access and file writes are strict, but the modules pass…
 - **2026-12-08** · [MiniMax M4 or GLM-5.4 as the omp smol model on OpenCode Go? Benchmarks, pricing, quota and community reports](https://laansdole.github.io/my-hermes-skills/reports/2026-12/2026-12-08-minimax-m4-vs-glm-5-4-omp-smol.html) — MiniMax M4 is the better smol model for this setup: it leads on the available benchmarks, costs less per token and gets about four times the…
-- **2026-11-22** · [Building ai-please-learn: a browser lab where neural networks visibly learn games, built in 28 hours by coordinated coding agents](https://laansdole.github.io/my-hermes-skills/reports/2026-11/2026-11-22-ai-please-learn-build-report.html) — ai-please-learn works as intended: all six built-in games and LLM-written games train visibly in the browser with three learning methods,…
 
 <!-- HERMES_REPORTS_END -->
 
