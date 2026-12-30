@@ -94,4 +94,4 @@
 
 ### Daily Byte of Humor <img src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/happy.gif" width="29px">
 
-<h3><strong>How many programmers does it take to screw in a light bulb?</strong></h3><h4><i>None. It's a hardware problem.</i></h4>
+<h3><strong>I was feeling depressed, my wife put her hand on my back and said "Earth."</strong></h3><h4><i>It meant the world to me.</i></h4>
